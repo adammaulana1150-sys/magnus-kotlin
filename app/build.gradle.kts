@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.personal.magnusinkotlin"
+    namespace = "com.magnuskotlin.chess"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.personal.magnusinkotlin"
+        applicationId = "com.magnuskotlin.chess"
         minSdk = 26
         targetSdk = 37
         versionCode = 1
@@ -34,6 +34,11 @@ android {
     buildFeatures {
         compose = true
     }
+    packaging {
+        jniLibs {
+            useLegacyPackaging = true
+        }
+    }
 }
 
 dependencies {
@@ -44,7 +49,9 @@ dependencies {
     implementation(libs.androidx.compose.ui.graphics)
     implementation(libs.androidx.compose.ui.tooling.preview)
     implementation(libs.androidx.core.ktx)
-    implementation(libs.androidx.lifecycle.runtime.ktx)
+    implementation(libs.androidx.lifecycle.viewmodel.compose)
+    implementation(libs.androidx.navigation.compose)
+    implementation(libs.chesslib)
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
