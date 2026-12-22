@@ -48,16 +48,14 @@ Jetpack Compose and Material 3 power portrait and landscape layouts, three persi
 
 ## Screenshots
 
-Screenshots are not included yet. Replace a slot with a Markdown image reference when you have a capture.
-
 <table>
   <tr>
-    <td align="center" width="50%"><sub>PORTRAIT SCREENSHOT SLOT</sub><br /><strong>Home</strong><br /><code>docs/screenshots/home.png</code></td>
-    <td align="center" width="50%"><sub>PORTRAIT SCREENSHOT SLOT</sub><br /><strong>Time Control / Setup</strong><br /><code>docs/screenshots/setup.png</code></td>
+    <td align="center" width="50%"><strong>Home</strong><br /><img src="docs/screenshots/home.jpeg" width="180" alt="Magnus Kotlin home screen" /></td>
+    <td align="center" width="50%"><strong>Time Control / Setup</strong><br /><img src="docs/screenshots/setup.jpeg" width="180" alt="Magnus Kotlin time control setup screen" /></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><sub>PORTRAIT OR LANDSCAPE SCREENSHOT SLOT</sub><br /><strong>Active Game vs Stockfish</strong><br /><code>docs/screenshots/game.png</code></td>
-    <td align="center" width="50%"><sub>PORTRAIT SCREENSHOT SLOT</sub><br /><strong>Settings</strong><br /><code>docs/screenshots/settings.png</code></td>
+    <td align="center" width="50%"><strong>Active Game vs Stockfish</strong><br /><img src="docs/screenshots/game.jpeg" width="180" alt="Magnus Kotlin active chess game against Stockfish" /></td>
+    <td align="center" width="50%"><strong>Settings</strong><br /><img src="docs/screenshots/settings.jpeg" width="180" alt="Magnus Kotlin settings screen" /></td>
   </tr>
 </table>
 
